@@ -9,7 +9,7 @@
 
     <key>ProgramArguments</key>
     <array>
-        <string>/Users/umut/mycodespaces/mac-anti-sleep/scripts/ai-sleep-guard</string>
+        <string>/Users/umut/Job/archived/mac-anti-sleep/scripts/ai-sleep-guard</string>
         <string>daemon</string>
     </array>
 
@@ -21,7 +21,7 @@
     <true/>
 
     <key>WorkingDirectory</key>
-    <string>/Users/umut/mycodespaces/mac-anti-sleep</string>
+    <string>/Users/umut/Job/archived/mac-anti-sleep</string>
 
     <key>StandardOutPath</key>
     <string>/Users/umut/Library/Logs/mac-anti-sleep/daemon_stdout.log</string>
